@@ -26,6 +26,7 @@ Arduino micro o arduino leonardo (arduino micro è più piccolo ed economico)
 
 
 **optionals**
+
 controllo infrarossi
 
 IR fototransistor, telecomando infrarossi 1-2€

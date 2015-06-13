@@ -1,6 +1,7 @@
 lista della spesa
 
-cavo jack per intervallometro, femmina o maschio(non so che attacco ci vuole) 
+cavo jack per intervallometro, femmina o maschio(non so che attacco ci vuole)  
+
       componenti necessari per intervallometro qui
       http://www.instructables.com/id/Intervalometer/
 switch(per controllo on/off, pausa/resume)
